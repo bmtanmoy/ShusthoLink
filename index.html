@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShusthoLink | সুস্থলিংক</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="nav">
+        <a href="#" class="logo">সুস্থ<span>লিংক</span></a>
+        <nav id="menu">
+            <a href="#services" data-en="Services">সেবা</a>
+            <a href="#how" data-en="How it works">কীভাবে কাজ করে</a>
+            <a href="#pricing" data-en="Pricing">মূল্য</a>
+            <a href="#faq" data-en="FAQ">প্রশ্নোত্তর</a>
+        </nav>
+        <button type="button" id="lang" class="chip">English</button>
+        <button type="button" id="burger" class="chip" aria-label="Menu">☰</button>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="reveal">
+                <h1><span data-en="Doctor's care for">ঘরে বসেই ডাক্তার,</span> <em id="rotate"></em></h1>
+                <p data-en="Online consultation from anywhere in Bangladesh.">বাংলাদেশের যেকোনো জায়গা থেকে অনলাইনে
+                    পরামর্শ নিন।</p>
+                <a href="#check" class="btn" data-en="Get started">শুরু করুন</a>
+            </div>
+            <div class="photo float">
+                <img src="./image/doctor-hero.avif" alt="Doctor">
+            </div>
+        </section>
+
+        <!-- Moving strip -->
+        <div class="marquee">
+            <div>
+                <span>✔ অনলাইন পরামর্শ · Online consultation</span>
+                <span>✔ গোপনীয়তা · Privacy</span>
+                <span>✔ বিকাশ / নগদ · bKash / Nagad</span>
+                <span>✔ সারা বাংলাদেশ · All Bangladesh</span>
+                <span>✔ অনলাইন পরামর্শ · Online consultation</span>
+                <span>✔ গোপনীয়তা · Privacy</span>
+                <span>✔ বিকাশ / নগদ · bKash / Nagad</span>
+                <span>✔ সারা বাংলাদেশ · All Bangladesh</span>
+            </div>
+        </div>
+
+        <!-- Services -->
+        <section id="services">
+            <h2 data-en="Our services">আমাদের সেবা</h2>
+            <div class="grid">
+                <article class="card reveal">
+                    <img src="./image/weight.jpg" alt="Healthy food">
+                    <h3 data-en="Weight management">ওজন নিয়ন্ত্রণ</h3>
+                    <p data-en="Diet and lifestyle guidance.">খাবার ও জীবনযাপন নিয়ে পরামর্শ।</p>
+                </article>
+                <article class="card reveal">
+                    <img src="./image/diabetes.jpg" alt="Glucose check">
+                    <h3 data-en="Diabetes care">ডায়াবেটিস সেবা</h3>
+                    <p data-en="Regular follow-up.">নিয়মিত ফলো-আপ।</p>
+                </article>
+                <article class="card reveal">
+                    <img src="./image/skin.jpg" alt="Skin care">
+                    <h3 data-en="Skin and hair">ত্বক ও চুল</h3>
+                    <p data-en="Talk to a specialist.">বিশেষজ্ঞের পরামর্শ নিন।</p>
+                </article>
+                <article class="card reveal">
+                    <img src="./image/mother.jpg" alt="Mother and child">
+                    <h3 data-en="Mother and child">মা ও শিশু</h3>
+                    <p data-en="Care for your family.">পরিবারের যত্ন।</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- How it works -->
+        <section id="how">
+            <h2 data-en="Three easy steps">সহজ তিনটি ধাপ</h2>
+            <div class="grid">
+                <div class="step reveal">
+                    <b>1</b>
+                    <h3 data-en="Share your details">তথ্য দিন</h3>
+                </div>
+                <div class="step reveal">
+                    <b>2</b>
+                    <h3 data-en="Talk to a doctor">ডাক্তারের সাথে কথা বলুন</h3>
+                </div>
+                <div class="step reveal">
+                    <b>3</b>
+                    <h3 data-en="Get your care plan">চিকিৎসা পরিকল্পনা নিন</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- BMI check -->
+        <section id="check" class="panel reveal">
+            <h2 data-en="Check your BMI (adults)">আপনার BMI দেখুন (প্রাপ্তবয়স্ক)</h2>
+            <form id="bmi">
+                <label>
+                    <span data-en="Weight (kg)">ওজন (কেজি)</span>
+                    <input id="kg" type="number" min="30" max="250" step="any" required>
+                </label>
+                <label>
+                    <span data-en="Height (cm)">উচ্চতা (সেমি)</span>
+                    <input id="cm" type="number" min="120" max="230" step="any" required>
+                </label>
+                <button type="submit" class="btn" data-en="Calculate">হিসাব করুন</button>
+            </form>
+            <p id="result" aria-live="polite"></p>
+        </section>
+
+        <!-- Pricing -->
+        <section id="pricing">
+            <h2 data-en="Pricing (sample)">মূল্য (নমুনা)</h2>
+            <div class="grid">
+                <div class="card price reveal">
+                    <h3 data-en="Single visit">একবার পরামর্শ</h3>
+                    <strong>৳৫০০</strong>
+                    <a href="#check" class="btn" data-en="Choose">বেছে নিন</a>
+                </div>
+                <div class="card price hot reveal">
+                    <h3 data-en="Monthly care">মাসিক সেবা</h3>
+                    <strong>৳১,২০০</strong>
+                    <a href="#check" class="btn" data-en="Choose">বেছে নিন</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq">
+            <h2 data-en="Questions">সাধারণ প্রশ্ন</h2>
+            <details>
+                <summary data-en="Will I always get medicine?">সবসময় কি ওষুধ দেওয়া হবে?</summary>
+                <p data-en="No. The doctor decides after assessment.">না। যাচাই করে ডাক্তার সিদ্ধান্ত নেবেন।</p>
+            </details>
+            <details>
+                <summary data-en="What about emergencies?">জরুরি অবস্থায় কী করব?</summary>
+                <p data-en="Call 999 or go to the nearest hospital.">৯৯৯-এ কল করুন বা কাছের হাসপাতালে যান।</p>
+            </details>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p data-en="Demo website. Not a live medical service.">এটি ডেমো ওয়েবসাইট, চালু চিকিৎসা সেবা নয়।</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
